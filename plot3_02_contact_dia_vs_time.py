@@ -89,7 +89,7 @@ FLUID_CONFIG = {
     '25 perc methanol': {
         'label': '25% Methanol',
         'panels': [
-            {'regime': 'Sticking',            'temp': 100, 'title': 'Case I: Sticking (Wetting Film, T=100°C)'},
+            {'regime': 'Sticking',            'temp': 130, 'title': 'Case I: Sticking (Wetting Film, T=130°C)'},
             {'regime': 'Leidenfrost',         'temp': 340, 'title': 'Case II: Leidenfrost Film Boiling (T=340°C)'}
         ]
     },
@@ -238,7 +238,7 @@ def plot_fluid_contact_dia(df, fl_key):
             has_lines = True
                     
         if has_lines:
-            ax.legend(fontsize=8.5, loc='upper right', framealpha=0.92, edgecolor='#cbd5e1')
+            ax.legend(fontsize=8.5, loc='upper right', framealpha=0.45, facecolor='white', edgecolor='#cbd5e1')
         else:
             ax.text(0.5, 0.5, "No Cases for this Regime at T", transform=ax.transAxes, ha='center', va='center', color='#94a3b8')
             
